@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Abdullah Bajwa 👋
 
-<!--
-**Abdullahbajwa-tech/Abdullahbajwa-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Freelance Web Developer, iOS App Developer, AI Developer, UI/UX & Graphic Designer**
 
-Here are some ideas to get you started:
+- 🌐 **Portfolio:** https://abdullah-bajwa-portfolio-website.vercel.app/
+- 💼 **LinkedIn:** https://www.linkedin.com/in/abdullah-bajwa-dev/
+- 📧 **Email:** abdullahbajwa4090@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I Build
+- **Web Development:** Custom websites, landing pages, interactive calculators & SEO-optimized web apps
+- **AI Development:** Voice & chat AI agents, RAG knowledge bases, LLM workflows & copilots
+- **App Development:** Native iOS apps and games from concept to App Store
+- **UI/UX & Graphic Design:** Figma interfaces, Framer builds, brand identities & pitch decks
