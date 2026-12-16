@@ -5,6 +5,7 @@
 - 🌐 **Portfolio:** https://abdullah-bajwa-portfolio-website.vercel.app/
 - 💼 **LinkedIn:** https://www.linkedin.com/in/abdullah-bajwa-dev/
 - 📧 **Email:** abdullahbajwa4090@gmail.com
+Founder, Vexalo AI: https://vexalo-ai.vercel.app/
 
 ### What I Build
 - **Web Development:** Custom websites, landing pages, interactive calculators & SEO-optimized web apps
